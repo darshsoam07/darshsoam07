@@ -1,160 +1,97 @@
-<!--
-  GitSkins-inspired Solar System profile README
-  Template reference: https://www.gitskins.com/templates/solar-system
-  GitSkins widgets documented at: https://github.com/asamassekou10/demo-gitskins
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg">
+  <img src="./assets/light/hero.svg" alt="Darsh Soam, Cloud and DevOps engineering">
+</picture>
 
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/wordmark?username=darshsoam07&theme=midnight&label=Darsh%20Soam"
-    width="100%"
-    alt="Darsh Soam animated wordmark"
-  />
-</p>
+I’m studying Computer Science and Engineering at MIET in Meerut, graduating in 2028. I build Python services and study what happens when the infrastructure beneath them fails.
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://www.gitskins.com/api/section/hero?username=darshsoam07&theme=midnight&mode=light"
-    />
-    <img
-      src="https://www.gitskins.com/api/section/hero?username=darshsoam07&theme=midnight&mode=dark"
-      width="100%"
-      alt="Animated GitHub profile hero for Darsh Soam"
-    />
-  </picture>
-</p>
+[Portfolio](https://darshsoam.vercel.app/) · [Selected work](#selected-work) · [Contact](#contact)
 
-<p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#my-solar-system">Solar system</a> &nbsp;·&nbsp;
-  <a href="#projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#skills">Skills</a> &nbsp;·&nbsp;
-  <a href="#activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#contact">Contact</a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/reliability.svg">
+  <img src="./assets/light/reliability.svg" alt="A request travels from api to queue, hits a fault before the worker, retries and reaches the database">
+</picture>
 
-<p align="center">
-  <a href="https://www.gitskins.com/templates/solar-system">Solar System template</a>
-  &nbsp;·&nbsp;
-  <a href="https://darshsoam.vercel.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/darshsoam07">GitHub</a>
-</p>
+In FailureLab, I can interrupt an inventory request and follow the order through the queue. I watch latency during the fault, then check whether the worker can finish the reservation after the connection returns.
 
----
+## Technology stack
 
-## About
-
-I'm a Computer Science and Engineering student at **MIET, Meerut**, graduating in **2028**. I build Python services and explore what happens when the infrastructure beneath them fails.
-
-My current focus is **Cloud, DevOps, Backend Engineering, and Site Reliability Engineering**—especially distributed workflows, queues, observability, and fault-tolerant systems.
-
-## My solar system
-
-> The sun is the engineer. Languages orbit as planets; projects are the worlds built in that system.
-
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/stack?username=darshsoam07&theme=midnight"
-    width="100%"
-    alt="Animated language and technology stack for Darsh Soam"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/stats?username=darshsoam07&theme=midnight"
-    width="100%"
-    alt="Live GitHub profile statistics for Darsh Soam"
-  />
-</p>
-
-## Projects
-
-These are the main systems in my orbit. Open a repository to explore its implementation.
-
-| Project | What it explores |
-| --- | --- |
-| [**FailureLab**](https://github.com/darshsoam07/FailureLab) | A resilience lab built around FastAPI, PostgreSQL, and RabbitMQ. It explores transactional outbox delivery, idempotent reservations, bounded retries, circuit breakers, and fault-injection experiments. |
-| [**QueryVault**](https://github.com/darshsoam07/QueryVault-Project) | A document-question-answering system using retrieval-augmented generation, PostgreSQL, and vector search. It focuses on evidence-backed answers and tenant-aware data access. |
-| [**Expense Tracker with Insights**](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | A Docker Compose finance dashboard built with Flask and SQLite, with category/date filtering and CSV or Excel exports. |
-
-<p align="center">
-  <a href="https://github.com/darshsoam07/FailureLab">
-    <img src="https://img.shields.io/badge/FailureLab-Explore%20Repository-20243A?style=for-the-badge&logo=github&logoColor=white" alt="Explore FailureLab" />
-  </a>
-  <a href="https://github.com/darshsoam07/QueryVault-Project">
-    <img src="https://img.shields.io/badge/QueryVault-Explore%20Repository-20243A?style=for-the-badge&logo=github&logoColor=white" alt="Explore QueryVault" />
-  </a>
-  <a href="https://github.com/darshsoam07/Expense-Tracker-with-Insights">
-    <img src="https://img.shields.io/badge/Expense%20Tracker-Explore%20Repository-20243A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Expense Tracker" />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/projects?username=darshsoam07&theme=midnight"
-    width="100%"
-    alt="GitSkins animated repository showcase"
-  />
-</p>
-
-## Skills
-
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/highlights?username=darshsoam07&theme=midnight&items=Cloud%20and%20DevOps::AWS%20%7C%20Terraform%20%7C%20Linux|Backend%20systems::Python%20%7C%20FastAPI%20%7C%20PostgreSQL|Reliability::RabbitMQ%20%7C%20Toxiproxy%20%7C%20Circuit%20breakers"
-    width="100%"
-    alt="Profile highlights across cloud, backend systems, and reliability engineering"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg">
+  <img src="./assets/light/stack.svg" alt="Technology stack as a request path: cloud and provisioning, delivery, services and data, reliability">
+</picture>
 
 <details>
-  <summary><strong>Expand my toolkit</strong></summary>
+<summary>Text version</summary>
 
-  | Area | Tools and technologies |
-  | --- | --- |
-  | **Cloud & provisioning** | AWS (EC2, VPC, IAM, S3, CloudWatch), Terraform, Linux, Bash |
-  | **Containers & delivery** | Docker, Docker Compose, Kubernetes, GitHub Actions |
-  | **Backend & data** | Python, FastAPI, Flask, PostgreSQL, RabbitMQ |
-  | **Frontend** | TypeScript, React |
-  | **Reliability** | Toxiproxy, readiness checks, bounded retries, circuit breakers |
+- **Cloud and provisioning** — AWS (EC2, VPC, IAM, S3, CloudWatch), Terraform, Linux, Bash
+- **Delivery** — Docker, Docker Compose, Kubernetes, GitHub Actions
+- **Services and data** — Python, FastAPI, Flask, PostgreSQL, RabbitMQ, TypeScript, React
+- **Reliability** — Toxiproxy, readiness checks, bounded retries, circuit breakers
 
 </details>
 
-## Activity
+## Selected work
 
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/heatmap?username=darshsoam07&theme=midnight&style=snake"
-    width="100%"
-    alt="Animated contribution graph in snake style"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/work-header.svg">
+  <img src="./assets/light/work-header.svg" alt="Selected work: experiments, retrieval and applications">
+</picture>
 
-<p align="center">
-  <sub>Planets = languages &nbsp;·&nbsp; Moons = repositories &nbsp;·&nbsp; Comets = contributions</sub>
-</p>
+<a href="https://github.com/darshsoam07/FailureLab">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-failurelab.svg">
+  <img src="./assets/light/tile-failurelab.svg" alt="FailureLab: open the repository" width="32%">
+</picture>
+</a>
+<a href="https://github.com/darshsoam07/QueryVault-Project">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-queryvault.svg">
+  <img src="./assets/light/tile-queryvault.svg" alt="QueryVault: open the repository" width="32%">
+</picture>
+</a>
+<a href="https://github.com/darshsoam07/Expense-Tracker-with-Insights">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-expense.svg">
+  <img src="./assets/light/tile-expense.svg" alt="Expense Tracker: open the repository" width="32%">
+</picture>
+</a>
+
+<details>
+<summary>What is inside each repository</summary>
+
+| Project | Inside the repository |
+| --- | --- |
+| [FailureLab](https://github.com/darshsoam07/FailureLab) | A FastAPI service records each order and its outbox event together. RabbitMQ delivers the work, and an SLO watchdog stops a fault experiment when latency breaches its threshold. |
+| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | A reader selects documents, asks a question, and opens the passage behind the answer. PostgreSQL combines text and vector search, with row-level policies for tenant isolation. |
+| [Expense Tracker with Insights](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | A Docker Compose finance dashboard built with Flask and SQLite. Each account can filter spending by category or date and export the results to CSV or Excel. |
+
+</details>
 
 ## Contact
 
-<p align="center">
-  <a href="https://darshsoam.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-20243A?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/darsh-soam-42a605324/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:darshsoam2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Darsh" />
-  </a>
-  <a href="https://github.com/darshsoam07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/contact.svg">
+  <img src="./assets/light/contact.svg" alt="Get in touch with Darsh Soam in Meerut, India">
+</picture>
 
-<p align="center">
-  <sub>Visual sections powered by <a href="https://www.gitskins.com/">GitSkins</a> · Solar System concept by <a href="https://www.gitskins.com/templates/solar-system">GitSkins Solar System</a></sub>
-</p>
+I’m looking for internships and entry-level roles in cloud, DevOps, platform engineering, and site reliability.
+
+<a href="mailto:darshsoam2006@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-email.svg">
+  <img src="./assets/light/btn-email.svg" alt="Email Darsh">
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/darsh-soam-42a605324/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-linkedin.svg">
+  <img src="./assets/light/btn-linkedin.svg" alt="LinkedIn profile">
+</picture>
+</a>
+<a href="https://github.com/darshsoam07">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-github.svg">
+  <img src="./assets/light/btn-github.svg" alt="GitHub profile">
+</picture>
+</a>
