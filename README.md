@@ -9,7 +9,7 @@ I’m studying Computer Science and Engineering at MIET in Meerut, graduating in
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/reliability.svg">
-  <img src="./assets/light/reliability.svg" alt="A request travels from api to queue, hits a fault before the worker, retries and reaches the database">
+  <img src="./assets/light/reliability.svg" alt="Animated request path in FailureLab: order API, PostgreSQL outbox, relay, RabbitMQ, worker, then a Toxiproxy fault in front of the inventory service, with bounded retries and a circuit breaker moving from closed to open to half-open and back to closed">
 </picture>
 
 In FailureLab, I can interrupt an inventory request and follow the order through the queue. I watch latency during the fault, then check whether the worker can finish the reservation after the connection returns.
@@ -18,16 +18,16 @@ In FailureLab, I can interrupt an inventory request and follow the order through
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg">
-  <img src="./assets/light/stack.svg" alt="Technology stack as a request path: cloud and provisioning, delivery, services and data, reliability">
+  <img src="./assets/light/stack.svg" alt="Technology stack as a request path: cloud and provisioning (learning), delivery, services and data, reliability">
 </picture>
 
 <details>
 <summary>Text version</summary>
 
-- **Cloud and provisioning** — AWS (EC2, VPC, IAM, S3, CloudWatch), Terraform, Linux, Bash
-- **Delivery** — Docker, Docker Compose, Kubernetes, GitHub Actions
-- **Services and data** — Python, FastAPI, Flask, PostgreSQL, RabbitMQ, TypeScript, React
-- **Reliability** — Toxiproxy, readiness checks, bounded retries, circuit breakers
+- **Cloud and provisioning** (learning) — AWS, Terraform, Kubernetes, Linux, Bash
+- **Delivery** — Docker, Docker Compose, GitHub Actions
+- **Services and data** — Python, FastAPI, PostgreSQL, pgvector, Supabase, RabbitMQ, React, TypeScript, Vite, Tailwind CSS
+- **Reliability** — transactional outbox, idempotent reservations, bounded retries, circuit breaker, SLO watchdog, readiness checks
 
 </details>
 
@@ -35,25 +35,31 @@ In FailureLab, I can interrupt an inventory request and follow the order through
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/work-header.svg">
-  <img src="./assets/light/work-header.svg" alt="Selected work: experiments, retrieval and applications">
+  <img src="./assets/light/work-header.svg" alt="Selected work: reliability, commerce, retrieval and ledgers">
 </picture>
 
 <a href="https://github.com/darshsoam07/FailureLab">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-failurelab.svg">
-  <img src="./assets/light/tile-failurelab.svg" alt="FailureLab: open the repository" width="32%">
+  <img src="./assets/light/tile-failurelab.svg" alt="FailureLab: open the repository" width="49%">
+</picture>
+</a>
+<a href="https://github.com/darshsoam07/ShopPilot">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-shoppilot.svg">
+  <img src="./assets/light/tile-shoppilot.svg" alt="ShopPilot: open the repository" width="49%">
 </picture>
 </a>
 <a href="https://github.com/darshsoam07/QueryVault-Project">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-queryvault.svg">
-  <img src="./assets/light/tile-queryvault.svg" alt="QueryVault: open the repository" width="32%">
+  <img src="./assets/light/tile-queryvault.svg" alt="QueryVault: open the repository" width="49%">
 </picture>
 </a>
 <a href="https://github.com/darshsoam07/Expense-Tracker-with-Insights">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-expense.svg">
-  <img src="./assets/light/tile-expense.svg" alt="Expense Tracker: open the repository" width="32%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-ledgerops.svg">
+  <img src="./assets/light/tile-ledgerops.svg" alt="LedgerOps: open the repository" width="49%">
 </picture>
 </a>
 
@@ -62,11 +68,23 @@ In FailureLab, I can interrupt an inventory request and follow the order through
 
 | Project | Inside the repository |
 | --- | --- |
-| [FailureLab](https://github.com/darshsoam07/FailureLab) | A FastAPI service records each order and its outbox event together. RabbitMQ delivers the work, and an SLO watchdog stops a fault experiment when latency breaches its threshold. |
-| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | A reader selects documents, asks a question, and opens the passage behind the answer. PostgreSQL combines text and vector search, with row-level policies for tenant isolation. |
-| [Expense Tracker with Insights](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | A Docker Compose finance dashboard built with Flask and SQLite. Each account can filter spending by category or date and export the results to CSV or Excel. |
+| [FailureLab](https://github.com/darshsoam07/FailureLab) | A FastAPI service commits each order and its outbox event in one PostgreSQL transaction. A relay publishes to RabbitMQ, and a worker reserves inventory through Toxiproxy with bounded retries (max 3 attempts, 1.5s deadline, exponential backoff with jitter) and a circuit breaker (CLOSED, OPEN, HALF_OPEN). An SLO watchdog aborts the experiment after error-rate or P95 breaches persist for three consecutive snapshots. Delivery is at-least-once, so idempotent reservations handle redelivery. |
+| [ShopPilot](https://github.com/darshsoam07/ShopPilot) | A modular monolith: a React and TypeScript storefront, FastAPI routers and services, and SQLAlchemy with Alembic over PostgreSQL. Checkout deducts stock atomically and creates a demo order without taking payment. Recommendations are deterministic catalogue queries, and cloud deployment is still planned. |
+| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | A reader selects documents, asks a question, and opens the passage behind the answer. Supabase provides auth and storage, PostgreSQL combines full-text and pgvector search, and row-level policies isolate tenants. An ingestion worker runs inside the Node application process. |
+| [LedgerOps](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | A FastAPI and PostgreSQL 17 modular monolith behind a React and TypeScript console. It covers a double-entry ledger, transfers, approvals, simulated payment rails, settlement and reconciliation, and operational exceptions. It simulates payment rails and is not a real payment processor. |
 
 </details>
+
+### Recent work
+
+<!-- recent-work:start -->
+| Project | Latest commit | Date |
+| --- | --- | --- |
+| [FailureLab](https://github.com/darshsoam07/FailureLab) | [Ui elements added](https://github.com/darshsoam07/FailureLab/commit/24ca1bb) | 2026-11-16 |
+| [ShopPilot](https://github.com/darshsoam07/ShopPilot) | [fix(ui): align legacy footer, mobile address actions, and configurable test channel](https://github.com/darshsoam07/ShopPilot/commit/e8d3650) | 2026-11-26 |
+| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | [perf: preload chat chunks on auth and eliminate post-signin loading flash](https://github.com/darshsoam07/QueryVault-Project/commit/72aa4df) | 2026-11-24 |
+| [LedgerOps](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | [PR 7e: Add customer-scoped operational exceptions and investigation workspace](https://github.com/darshsoam07/Expense-Tracker-with-Insights/commit/82396cf) | 2026-11-22 |
+<!-- recent-work:end -->
 
 ## Contact
 
