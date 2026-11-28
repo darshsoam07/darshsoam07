@@ -89,7 +89,7 @@ def hero(t):
     nodes = ''.join(f'<g class="n{i}"><circle cx="{x}" cy="{y}" r="4" fill="{c["accent"]}"/></g>'
                     for i, (x, n) in enumerate(zip(xs, names)))
     body = (
-        f'<g class="rise" style="animation-delay:.05s"><text class="m" x="48" y="72" font-size="13" fill="{c["mute"]}">Computer Science · MIET Meerut · 2028</text></g>'
+        f'<g class="rise" style="animation-delay:.05s"><text class="m" x="48" y="72" font-size="16" fill="{c["mute"]}">Computer Science · MIET Meerut · 2028</text></g>'
         f'<g class="rise" style="animation-delay:.15s"><text x="46" y="162" font-size="76" font-weight="500" letter-spacing="-1.5" fill="{c["t1"]}">Darsh Soam</text></g>'
         f'<g class="rise" style="animation-delay:.25s"><text x="48" y="208" font-size="26" fill="{c["t2"]}">Cloud and DevOps engineering</text></g>'
         f'<path d="M{xs[0]} {y}H{xs[-1]}" stroke="{c["line"]}" stroke-width="2"/>'
@@ -126,9 +126,9 @@ def reliability(t):
     css = '.b1,.b2,.b3,.b4{display:none}' + css.replace(RM, RM + '.b1,.b2,.b3,.b4{display:inline}', 1)
     nodes = ''.join(
         f'<circle cx="{x}" cy="{y}" r="6" fill="{c["bg"]}" stroke="{c["t2"]}" stroke-width="1.5"/>'
-        f'<text class="m" x="{x}" y="{y+34}" text-anchor="{"start" if i == 0 else "end" if i == 6 else "middle"}" font-size="12" fill="{c["mute"]}">{n}</text>'
+        f'<text class="m" x="{x}" y="{y+34}" text-anchor="{"start" if i == 0 else "end" if i == 6 else "middle"}" font-size="14" fill="{c["mute"]}">{n}</text>'
         for i, (x, n) in enumerate(zip(xs, names)))
-    chip = lambda cls, txt, col: f'<text class="m {cls}" x="624" y="{y-38}" text-anchor="middle" font-size="12" fill="{col}">{txt}</text>'
+    chip = lambda cls, txt, col: f'<text class="m {cls}" x="624" y="{y-38}" text-anchor="middle" font-size="14" fill="{col}">{txt}</text>'
     body = (
         f'<text x="48" y="84" font-size="40" font-weight="500" letter-spacing="-.8" fill="{c["t1"]}">When a request fails</text>'
         f'<text x="48" y="120" font-size="18" fill="{c["t2"]}">Trace the fault, then watch the recovery</text>'
@@ -141,7 +141,7 @@ def reliability(t):
         + chip('cs', 'breaker CLOSED · OPEN · HALF_OPEN', c['mute'])
         + chip('b1', 'breaker CLOSED', c['t2']) + chip('b2', 'breaker OPEN', c['fault'])
         + chip('b3', 'breaker HALF_OPEN', c['fault']) + chip('b4', 'breaker CLOSED', c['accent'])
-        + f'<text class="m" x="48" y="262" font-size="12" fill="{c["mute"]}">Outbox delivery is at-least-once. The order UUID is the idempotency key.</text>'
+        + f'<text class="m" x="48" y="262" font-size="14" fill="{c["mute"]}">Outbox delivery is at-least-once. The order UUID is the idempotency key.</text>'
         + f'<circle class="pk" cx="{xs[0]}" cy="{y}" r="5" fill="{c["accent"]}" style="opacity:0"/>')
     css = css.replace('.cs{opacity:0}', '')
     css = css.replace(RM + '.b1,.b2,.b3,.b4{display:inline}', RM + '.b1,.b2,.b3,.b4{display:inline}.cs{display:none}', 1)
@@ -186,10 +186,10 @@ def work_header(t):
            + ''.join(f'.n{i}{{animation:pop .4s {EASE} {0.2 + 1.4*i/3:.2f}s backwards}}' for i in range(4))
            + '@keyframes pop{from{opacity:0}}}')
     nodes = ''.join(f'<g class="n{i}"><circle cx="{x}" cy="{y}" r="4" fill="{c["accent"]}"/>'
-                    f'<text class="m" x="{x}" y="{y+28}" text-anchor="{"end" if i == 3 else "middle"}" font-size="12" fill="{c["mute"]}">0{i+1}</text></g>'
+                    f'<text class="m" x="{x}" y="{y+28}" text-anchor="{"end" if i == 3 else "middle"}" font-size="14" fill="{c["mute"]}">0{i+1}</text></g>'
                     for i, x in enumerate(xs))
     body = (f'<text x="48" y="78" font-size="40" font-weight="500" letter-spacing="-.8" fill="{c["t1"]}">Selected work</text>'
-            f'<text x="48" y="112" font-size="18" fill="{c["t2"]}">Reliability, commerce, retrieval and ledgers</text>'
+            f'<text x="48" y="112" font-size="20" fill="{c["t2"]}">Reliability, commerce, retrieval and ledgers</text>'
             f'<path d="M{xs[0]} {y}H{xs[-1]}" stroke="{c["line"]}" stroke-width="2"/>'
             f'<path class="d" d="M{xs[0]} {y}H{xs[-1]}" stroke="{c["accent"]}" stroke-width="2"/>' + nodes)
     return svg(960, 140, 'Selected work: reliability, commerce, retrieval and ledgers', body, css, ['sans4', 'sans5', 'mono4'], t)
@@ -233,9 +233,9 @@ def contact(t):
     css = (f'.d{{stroke-dasharray:{L};stroke-dashoffset:0}}' + RM +
            f'.d{{animation:draw 1.2s {EASE} .3s backwards}}@keyframes draw{{from{{stroke-dashoffset:{L}}}}}'
            f'.rise{{animation:rise .7s {EASE} backwards}}@keyframes rise{{from{{opacity:0;transform:translateY(8px)}}}}}}')
-    body = (f'<text class="m" x="48" y="62" font-size="13" fill="{c["mute"]}">Meerut, India</text>'
+    body = (f'<text class="m" x="48" y="62" font-size="16" fill="{c["mute"]}">Meerut, India</text>'
             f'<text x="46" y="114" font-size="44" font-weight="500" letter-spacing="-.9" fill="{c["t1"]}">Get in touch</text>'
-            f'<text x="48" y="148" font-size="18" fill="{c["t2"]}">Open to internships and entry-level roles</text>'
+            f'<text x="48" y="148" font-size="20" fill="{c["t2"]}">Open to internships and entry-level roles</text>'
             f'<path d="M{xs0} {y}H{xe}" stroke="{c["line"]}" stroke-width="2"/>'
             f'<path class="d" d="M{xs0} {y}H{xe}" stroke="{c["accent"]}" stroke-width="2"/>'
             f'<circle cx="{xs0}" cy="{y}" r="4" fill="{c["accent"]}"/>'

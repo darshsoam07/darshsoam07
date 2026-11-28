@@ -41,25 +41,25 @@ In FailureLab, I can interrupt an inventory request and follow the order through
 <a href="https://github.com/darshsoam07/FailureLab">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-failurelab.svg">
-  <img src="./assets/light/tile-failurelab.svg" alt="FailureLab: open the repository" width="49%">
+  <img src="./assets/light/tile-failurelab.svg" alt="FailureLab: open the repository" width="440">
 </picture>
 </a>
 <a href="https://github.com/darshsoam07/ShopPilot">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-shoppilot.svg">
-  <img src="./assets/light/tile-shoppilot.svg" alt="ShopPilot: open the repository" width="49%">
+  <img src="./assets/light/tile-shoppilot.svg" alt="ShopPilot: open the repository" width="440">
 </picture>
 </a>
 <a href="https://github.com/darshsoam07/QueryVault-Project">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-queryvault.svg">
-  <img src="./assets/light/tile-queryvault.svg" alt="QueryVault: open the repository" width="49%">
+  <img src="./assets/light/tile-queryvault.svg" alt="QueryVault: open the repository" width="440">
 </picture>
 </a>
 <a href="https://github.com/darshsoam07/Expense-Tracker-with-Insights">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tile-ledgerops.svg">
-  <img src="./assets/light/tile-ledgerops.svg" alt="LedgerOps: open the repository" width="49%">
+  <img src="./assets/light/tile-ledgerops.svg" alt="LedgerOps: open the repository" width="440">
 </picture>
 </a>
 
