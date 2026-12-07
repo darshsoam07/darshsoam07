@@ -81,8 +81,8 @@ In FailureLab, I can interrupt an inventory request and follow the order through
 | Project | Latest commit | Date |
 | --- | --- | --- |
 | [FailureLab](https://github.com/darshsoam07/FailureLab) | [Ui elements added](https://github.com/darshsoam07/FailureLab/commit/24ca1bb) | 2026-11-16 |
-| [ShopPilot](https://github.com/darshsoam07/ShopPilot) | [fix(ui): align legacy footer, mobile address actions, and configurable test channel](https://github.com/darshsoam07/ShopPilot/commit/e8d3650) | 2026-11-26 |
-| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | [perf: preload chat chunks on auth and eliminate post-signin loading flash](https://github.com/darshsoam07/QueryVault-Project/commit/72aa4df) | 2026-11-24 |
+| [ShopPilot](https://github.com/darshsoam07/ShopPilot) | [chore(hardening): enforce checkout/cart locking, rate limiting, pagination, and frontend error boundaries](https://github.com/darshsoam07/ShopPilot/commit/f13c0e8) | 2026-12-02 |
+| [QueryVault](https://github.com/darshsoam07/QueryVault-Project) | [Final API config](https://github.com/darshsoam07/QueryVault-Project/commit/efc5ea6) | 2026-12-02 |
 | [LedgerOps](https://github.com/darshsoam07/Expense-Tracker-with-Insights) | [PR 7e: Add customer-scoped operational exceptions and investigation workspace](https://github.com/darshsoam07/Expense-Tracker-with-Insights/commit/82396cf) | 2026-11-22 |
 <!-- recent-work:end -->
 
